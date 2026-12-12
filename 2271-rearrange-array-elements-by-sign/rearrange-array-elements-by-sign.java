@@ -13,9 +13,7 @@ class Solution {
             j+=2;
         }
         }
-         for(int k=0;k<nums.length;k++){
-            nums[k]=arr[k];
-         }
-        return nums;
+         
+        return arr;
     }
 }
